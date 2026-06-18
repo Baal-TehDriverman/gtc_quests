@@ -1,0 +1,26 @@
+{
+  "book": "WIND (Fu) - Additional Quests 21-40",
+  "principle": "Deepen tradition knowledge: rival systems, perception mastery, counter-doctrines",
+  "quests": [
+    {"id": "WIND_021", "title": "REDmod vs Vortex vs Manual", "type": "mod_manager_comparison", "chapter": "Wind", "objective": "Benchmark 3 mod managers: load time, conflict detection, update handling, rollback", "reward": "Mod manager oracle"},
+    {"id": "WIND_022", "title": "WolvenKit vs CR2W vs Native", "type": "toolchain_comparison", "chapter": "Wind", "objective": "Compare 3 REDscript workflows: accuracy, speed, debugging, output size", "reward": "Toolchain master"},
+    {"id": "WIND_023", "title": "CET vs ImGui vs Native UI", "type": "ui_framework_comparison", "chapter": "Wind", "objective": "Build same overlay in 3 frameworks; measure FPS impact, memory, flexibility", "reward": "UI architect"},
+    {"id": "WIND_024", "title": "Lua vs REDscript vs C++", "type": "language_comparison", "chapter": "Wind", "objective": "Implement same quest logic in 3 languages; compare performance, maintainability", "reward": "Polyglot modder"},
+    {"id": "WIND_025", "title": "Proton vs Windows Native", "type": "platform_comparison", "chapter": "Wind", "objective": "Run identical mod loadout on Proton + Windows; compare: FPS, VRAM, stability, features", "reward": "Platform agnostic"},
+    {"id": "WIND_026", "title": "NVIDIA vs AMD vs Intel GPU", "type": "hardware_comparison", "chapter": "Wind", "objective": "Profile Cyberpunk on 3 vendors: VRAM usage, driver bugs, feature support", "reward": "Hardware whisperer"},
+    {"id": "WIND_027", "title": "DLSS vs FSR vs XeSS vs Native", "type": "upscaling_comparison", "chapter": "Wind", "objective": "Quantitative: image quality (SSIM), performance, ghosting, latency at 1080p/1440p/4K", "reward": "Upscaling scientist"},
+    {"id": "WIND_028", "title": "Ray Tracing: On vs Off vs Hybrid", "type": "rt_comparison", "chapter": "Wind", "objective": "Measure: visual delta, FPS cost, VRAM cost, stability per RT feature", "reward": "RT economist"},
+    {"id": "WIND_029", "title": "Crowd Density: 0.5x vs 1x vs 2x", "type": "crowd_density_comparison", "chapter": "Wind", "objective": "Test NPC counts: VRAM, CPU, GPU, gameplay feel, quest breakage", "reward": "Crowd calibrator"},
+    {"id": "WIND_030", "title": "Traffic Systems: Vanilla vs Modded", "type": "traffic_comparison", "chapter": "Wind", "objective": "Compare: pathfinding, density, accidents, player interaction, performance", "reward": "Traffic engineer"},
+    {"id": "WIND_031", "title": "Perception Systems: Enemy vs Player", "type": "perception_audit", "chapter": "Wind", "objective": "Audit: what NPCs see vs what player sees; find asymmetries, exploits", "reward": "Perception auditor"},
+    {"id": "WIND_032", "title": "Audio Engine: Wwise vs Modded", "type": "audio_comparison", "chapter": "Wind", "objective": "Test: occlusion, reverb, spatialization, priority, streaming, CPU cost", "reward": "Audio engineer"},
+    {"id": "WIND_033", "title": "Animation System: Blending vs Procedural", "type": "animation_comparison", "chapter": "Wind", "objective": "Compare: blend trees, motion matching, IK, physics, transitions, glitches", "reward": "Animation analyst"},
+    {"id": "WIND_034", "title": "Physics: Havok vs Modded", "type": "physics_comparison", "chapter": "Wind", "objective": "Test: vehicle, ragdoll, cloth, destruction, particles, determinism", "reward": "Physics investigator"},
+    {"id": "WIND_035", "title": "Streaming: Vanilla vs ArchiveXL", "type": "streaming_comparison", "chapter": "Wind", "objective": "Measure: pop-in, LOD transitions, memory, load times, asset counts", "reward": "Streaming optimizer"},
+    {"id": "WIND_036", "title": "Save System: Corruption Resistance", "type": "save_testing", "chapter": "Wind", "objective": "Stress: 1000 quicksaves, power loss, mod changes, version upgrades", "reward": "Save guardian"},
+    {"id": "WIND_037", "title": "Multiplayer: REDmod vs Native", "type": "mp_testing", "chapter": "Wind", "objective": "Test: desync, latency, cheat detection, mod compatibility, session migration", "reward": "Netcode analyst"},
+    {"id": "WIND_038", "title": "Mod Conflict Resolution Patterns", "type": "conflict_patterns", "chapter": "Wind", "objective": "Catalog 100 conflicts: TweakDB override, script clash, asset collision, load order", "reward": "Conflict resolver"},
+    {"id": "WIND_039", "title": "Community Best Practices Audit", "type": "community_audit", "chapter": "Wind", "objective": "Review 50 top Nexus mods: code quality, documentation, updates, support", "reward": "Community historian"},
+    {"id": "WIND_040", "title": "Wind Book Complete", "type": "culmination", "chapter": "Wind", "objective": "All 40 Wind quests; know every Cyberpunk system better than CDPR; Hod wave active", "reward": "WIND MASTER SEAL", "msn_integration": "Unlocks full Void Book + Hod wave sustained"}
+  ]
+}

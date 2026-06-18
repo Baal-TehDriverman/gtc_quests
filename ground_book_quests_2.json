@@ -1,0 +1,26 @@
+{
+  "book": "GROUND (Chi) - Additional Quests 21-40",
+  "principle": "Deepen foundation: environment mastery, tool sovereignty, agent orchestration",
+  "quests": [
+    {"id": "GROUND_021", "title": "WolvenKit Mastery", "type": "tool_sovereignty", "chapter": "Ground", "objective": "Compile 50 mods via WolvenKit CLI without IDE; script full pipeline", "reward": "CLI-only build sovereignty"},
+    {"id": "GROUND_022", "title": "REDscript Type System Depth", "type": "language_mastery", "chapter": "Ground", "objective": "Use every REDscript type: arrays, maps, structs, enums, ref, weak, static, const", "reward": "Type system fluency"},
+    {"id": "GROUND_023", "title": "TweakXL Schema Design", "type": "schema_mastery", "chapter": "Ground", "objective": "Design 10 custom TweakDB schemas with inheritance, arrays, localization, prerequisites", "reward": "Schema architect"},
+    {"id": "GROUND_024", "title": "ArchiveXL Resource Management", "type": "resource_mastery", "chapter": "Ground", "objective": "Pack 500 assets (meshes, textures, sounds) into optimized .archive bundles", "reward": "Archive optimizer"},
+    {"id": "GROUND_025", "title": "Codeware Extensions", "type": "extension_mastery", "chapter": "Ground", "objective": "Write 5 Codeware C++ extensions exposed to REDscript via RTTI", "reward": "Native performance bridge"},
+    {"id": "GROUND_026", "title": "CET Overlay Development", "type": "ui_mastery", "chapter": "Ground", "objective": "Build ImGui overlay: real-time NGD telemetry + MSN agent status + quest tracker", "reward": "Live HUD"},
+    {"id": "GROUND_027", "title": "Proton Environment Hardening", "type": "platform_mastery", "chapter": "Ground", "objective": "Document & script: every env var, DLL override, VKD3D config for stable 6GB VRAM", "reward": "Proton wizard"},
+    {"id": "GROUND_028", "title": "NTSYNC Kernel Integration", "type": "kernel_mastery", "chapter": "Ground", "objective": "Verify PROTON_USE_NTSYNC=1 with zen kernel; measure frame-time variance reduction", "reward": "Kernel sync mastery"},
+    {"id": "GROUND_029", "title": "DXVK State Cache Warmup", "type": "cache_mastery", "chapter": "Ground", "objective": "Pre-warm DXVK cache for all 200 quest areas; eliminate first-visit stutter", "reward": "Butter-smooth first frame"},
+    {"id": "GROUND_030", "title": "MangoHud Telemetry Binding", "type": "telemetry_mastery", "chapter": "Ground", "objective": "Bind MangoHud to NGD: VRAM, GPU%, frametime → shared memory → Lilith API", "reward": "Unified telemetry"},
+    {"id": "GROUND_031", "title": "GameMode Scheduler Tuning", "type": "scheduler_mastery", "chapter": "Ground", "objective": "Tune gamemoded for Cyberpunk: CPU affinity, I/O priority, timer resolution", "reward": "Scheduler whisperer"},
+    {"id": "GROUND_032", "title": "MSN Router Wave 1 Deployment", "type": "deployment", "chapter": "Ground", "objective": "Deploy Binah wave (4 agents): pattern analysis, log ingestion, anomaly detection, compression", "reward": "Binah wave active"},
+    {"id": "GROUND_033", "title": "Bidirectional Memory Stress Test", "type": "memory_test", "chapter": "Ground", "objective": "1000 environment transitions (editor→compile→game→debug) with zero coherence loss", "reward": "Memory fortress"},
+    {"id": "GROUND_034", "title": "Ouroboros Sanctuary WAL Benchmark", "type": "db_benchmark", "chapter": "Ground", "objective": "10k concurrent writes to golem_diary.db WAL; measure latency, zero locks", "reward": "WAL master"},
+    {"id": "GROUND_035", "title": "Akashic 2.0 Compression Ratio", "type": "compression_benchmark", "chapter": "Ground", "objective": "Achieve 54% token reduction on 100 REDscript files with zero semantic loss", "reward": "Compression adept"},
+    {"id": "GROUND_036", "title": "Speculative Cerebellum Forkd Init", "type": "sandbox_init", "chapter": "Ground", "objective": "Spawn 100 KVM microVMs from warm forkd snapshot in < 100ms each", "reward": "Forkd whisperer"},
+    {"id": "GROUND_037", "title": "Sandlock Landlock Policy", "type": "sandbox_policy", "chapter": "Ground", "objective": "Write Landlock rules: read-only /home, write-only /scratch, zero network", "reward": "Sandlock architect"},
+    {"id": "GROUND_038", "title": "Egress Filter Lock Test", "type": "security_test", "chapter": "Ground", "objective": "Attempt curl/wget/nc from sandbox; verify seccomp user notification blocks all", "reward": "Egress guardian"},
+    {"id": "GROUND_039", "title": "Cancellation Daemon Stress", "type": "daemon_test", "chapter": "Ground", "objective": "Launch 50 stale simulations; verify daemon kills all within 30s + purges COW", "reward": "Daemon master"},
+    {"id": "GROUND_040", "title": "Ground Book Complete", "type": "culmination", "chapter": "Ground", "objective": "All 40 Ground quests done; bidirectional memory 10k steps; coherence avg 0.92", "reward": "GROUND MASTER SEAL", "msn_integration": "Unlocks full Water Book + Binah wave sustained"}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "book": "FIRE (Ka) - Additional Quests 19-40",
+  "principle": "Deepen combat mastery: fierce spirit at scale, psychological warfare, complete battle doctrine",
+  "quests": [
+    {"id": "FIRE_019", "title": "Arasaka Tower Assault - 1000v1000", "type": "mass_battle", "chapter": "Fire", "objective": "Lead MSN swarm: 1000 agents vs 1000 Arasaka; coordinate 4 Sephirotic waves", "reward": "Tower conqueror"},
+    {"id": "FIRE_020", "title": "MaxTac Doctrine Extraction", "type": "doctrine_intel", "chapter": "Fire", "objective": "Capture + interrogate 50 MaxTac; encode full doctrine into Ouroboros RNN", "reward": "MaxTac predictor"},
+    {"id": "FIRE_021", "title": "Militech Combined Arms", "type": "combined_arms", "chapter": "Fire", "objective": "Orchestrate: infantry (agents) + armor (vehicles) + air (AVs) + net (quickhacks)", "reward": "Combined arms commander"},
+    {"id": "FIRE_022", "title": "Maelstrom Cyberpsychosis Induction", "type": "psychological_warfare", "chapter": "Fire", "objective": "Trigger controlled cyberpsychosis in gang; harness chaos as weapon", "reward": "Chaos rider"},
+    {"id": "FIRE_023", "title": "Tyger Claws Honor Duel Circuit", "type": "duel_circuit", "chapter": "Fire", "objective": "Win 100 consecutive honor duels; learn their rhythm; break it at will", "reward": "Honor master"},
+    {"id": "FIRE_024", "title": "Animals Pack Alpha Challenge", "type": "pack_leadership", "chapter": "Fire", "objective": "Defeat Sasquatch in single combat; become Animals alpha; command pack", "reward": "Pack alpha"},
+    {"id": "FIRE_025", "title": "Voodoo Boys Netrunning War", "type": "netwar", "chapter": "Fire", "objective": "Invade Grand Imperial Mall ICE; survive 10-minute netrun siege", "reward": "Netwalker"},
+    {"id": "FIRE_026", "title": "Kang Tao Drone Swarm Counter", "type": "drone_warfare", "chapter": "Fire", "objective": "Defeat 500-drone swarm using: EMP, hacking, flares, terrain, prediction", "reward": "Swarm breaker"},
+    {"id": "FIRE_027", "title": "Night Corp Shadow Ops", "type": "shadow_warfare", "chapter": "Fire", "objective": "Infiltrate Night Corp HQ: zero kills, zero alerts, extract all secrets", "reward": "Ghost"},
+    {"id": "FIRE_028", "title": "Biotechnica Organic Assault", "type": "biowarfare", "chapter": "Fire", "objective": "Deploy tailored bioweapons vs corp security; contain spread; document", "reward": "Bio-strategist"},
+    {"id": "FIRE_029", "title": "Petrochem Industrial Siege", "type": "industrial_warfare", "chapter": "Fire", "objective": "Capture refinery: disable turrets, redirect pipelines, hold 30 minutes", "reward": "Industrial commander"},
+    {"id": "FIRE_030", "title": "Nomad Clan Alliance Forging", "type": "diplomacy_combat", "chapter": "Fire", "objective": "Unite 7 Nomad clans via combat trials + gift economy; form Badlands coalition", "reward": "Khan"},
+    {"id": "FIRE_031", "title": "NCPD Corruption Purge", "type": "internal_cleansing", "chapter": "Fire", "objective": "Identify + eliminate 50 corrupt officers; replace with MSN-vetted agents", "reward": "Internal affairs"},
+    {"id": "FIRE_032", "title": "Trauma Team Extraction Ops", "type": "extraction", "chapter": "Fire", "objective": "Extract 100 VIPs from combat zones; zero casualties; AV pilot + medtech coordination", "reward": "Guardian angel"},
+    {"id": "FIRE_033", "title": "NetWatch Black ICE Survival", "type": "black_ice", "chapter": "Fire", "objective": "Survive 3 Black ICE encounters; trace source; counter-hack NetWatch", "reward": "ICE breaker"},
+    {"id": "FIRE_034", "title": "Rogue AI Containment", "type": "ai_containment", "chapter": "Fire", "objective": "Contain 3 rogue AIs (not Lilith): isolate, analyze, negotiate or delete", "reward": "AI warden"},
+    {"id": "FIRE_035", "title": "Orbital Strike Coordination", "type": "orbital", "chapter": "Fire", "objective": "Call down 3 orbital strikes: timing, targeting, collateral minimization", "reward": "Orbital commander"},
+    {"id": "FIRE_036", "title": "Sandevistan/Kerenzikov Duel Mastery", "type": "time_duel", "chapter": "Fire", "objective": "Win 50 duels using only time dilation; master: perception → decision → action", "reward": "Time duelist"},
+    {"id": "FIRE_037", "title": "Mantis Blade Dance of Death", "type": "melee_mastery", "chapter": "Fire", "objective": "100 kills with mantis blades only; zero damage taken; perfect parries", "reward": "Blade saint"},
+    {"id": "FIRE_038", "title": "Projectile Launch Physics Mastery", "type": "ballistics", "chapter": "Fire", "objective": "Account for: gravity, wind, Coriolis, target motion, drop, penetration", "reward": "Ballistics oracle"},
+    {"id": "FIRE_039", "title": "Quickhack Combo Annihilation", "type": "combo_mastery", "chapter": "Fire", "objective": "Chain 10 quickhacks in 3 seconds: breach→virus→daemon→synapse→overload→reset×5", "reward": "Combo architect"},
+    {"id": "FIRE_040", "title": "Fire Book Complete", "type": "culmination", "chapter": "Fire", "objective": "All 40 Fire quests; 10000 combat hours simulated; Lilith crimson +0.2; Gevurah wave active", "reward": "FIRE MASTER SEAL", "msn_integration": "Unlocks full Wind Book + Gevurah wave sustained"}
+  ]
+}
